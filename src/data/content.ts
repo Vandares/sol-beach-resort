@@ -49,9 +49,9 @@ export const FACILITY_IMAGES: Record<string, string> = {
 export const UNITS = [
   { id: "villa", area: 110, shots: 3 },
   { id: "two-bed", area: 85, shots: 2 },
-  { id: "exec", area: 60, shots: 2 },
-  { id: "grand", area: 46, shots: 2 },
   { id: "one-bed", area: 45, shots: 3 },
+  { id: "grand", area: 46, shots: 2 },
+  { id: "exec", area: 60, shots: 2 },
 ] as const;
 
 export type UnitId = (typeof UNITS)[number]["id"];
@@ -208,11 +208,11 @@ const en: Dict = {
     items: {
       beach: { name: "Beach & Lagoon", body: "Private shoreline and a clear lagoon on the Red Sea." },
       pools: { name: "Pools", body: "Open water through the day, lit through the evening." },
-      units: { name: "Units", body: "Villa, suite, double studio and single studio." },
+      units: { name: "Units", body: "Villa, two and one bedroom apartments, grand studio and executive suite." },
       salon: { name: "The Salon", body: "A complete personal care experience in a private setting." },
       diwaniyah: { name: "Diwaniyah", body: "Modern warmth built for meetings and gatherings." },
       gym: { name: "The Gym", body: "Modern equipment, calm surroundings, room to focus." },
-      nightshift: { name: "Night Shift", body: "The evening side of SOL, in full neon." },
+      nightshift: { name: "Night Shift", body: "The night life of SOL, in full neon." },
       padel: { name: "Padel Court", body: "Sport and social interaction on the same court." },
       volleyball: { name: "Volleyball Court", body: "A beach court that keeps the day moving." },
       kids: { name: "Kids' Area", body: "Safe and engaging, so parents can be at ease." },
@@ -462,11 +462,11 @@ const ar: Dict = {
     items: {
       beach: { name: "الشاطئ واللاجون", body: "شاطئ خاص ولاجون صافٍ على البحر الأحمر." },
       pools: { name: "المسابح", body: "مياه مفتوحة طوال النهار، ومضاءة طوال المساء." },
-      units: { name: "الوحدات", body: "فيلا، وجناح، وستوديو مزدوج، وستوديو مفرد." },
+      units: { name: "الوحدات", body: "فيلا، وشقتان بغرفتين وبغرفة، وستوديو جراند، وجناح تنفيذي." },
       salon: { name: "الصالون", body: "تجربة عناية متكاملة في مساحة تراعي الخصوصية." },
       diwaniyah: { name: "الديوانية", body: "دفء عصري مصمم للاجتماعات والجلسات." },
       gym: { name: "الجيم", body: "أحدث الأجهزة، وأجواء هادئة تشجّع على التركيز." },
-      nightshift: { name: "نايت شفت", body: "الوجه المسائي لسول، بكامل النيون." },
+      nightshift: { name: "نايت شفت", body: "الحياة الليلية في سول، بكامل النيون." },
       padel: { name: "ملعب البادل", body: "رياضة وتفاعل اجتماعي على الملعب نفسه." },
       volleyball: { name: "ملعب الكرة الطائرة", body: "ملعب شاطئي يبقي اليوم في حركة." },
       kids: { name: "ألعاب الأطفال", body: "مساحة آمنة وممتعة تمنح الأهل راحة وطمأنينة." },
