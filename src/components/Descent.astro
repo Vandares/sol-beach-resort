@@ -109,17 +109,14 @@ const bubbles = Array.from({ length: 26 }, () => {
           </div>
 
           <div class="grid grid-cols-2 gap-3 lg:col-span-6">
-            {tiles.map((img, i) => (
+            {tiles.map((img) => (
               <Image
                 src={img}
                 alt=""
                 aria-hidden="true"
                 widths={[300, 500, 740]}
                 sizes="(min-width: 1024px) 22vw, 44vw"
-                class:list={[
-                  "aspect-[3/4] w-full rounded-[2px] object-cover",
-                  i % 2 === 1 && "mt-8",
-                ]}
+                class="aspect-[3/4] w-full rounded-[2px] object-cover"
               />
             ))}
           </div>
