@@ -507,7 +507,7 @@ const ar: Dict = {
     ],
   },
   reviews: {
-    title: "ماذا يقول الأعضاء",
+    title: "ماذا يقول العملاء",
     alt: "Member reviews",
     stat: "تقييم من",
     items: [
