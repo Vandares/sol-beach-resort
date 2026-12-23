@@ -11,7 +11,7 @@ const c = t(locale);
     <div class="flex flex-wrap items-end justify-between gap-6 border-t border-espresso/12 pt-16">
       <div>
         <h2 class="text-[clamp(1.75rem,3.4vw,2.5rem)] font-light tracking-[-0.02em]">{c.reviews.title}</h2>
-        <p class="lockup__alt mt-2">{c.reviews.alt}</p>
+        {c.reviews.alt && <p class="lockup__alt mt-2">{c.reviews.alt}</p>}
       </div>
       <p class="text-[0.9rem] text-ink/55">
         <span class="text-[2rem] font-light leading-none text-ink tabular-nums">{CONTACT.rating}</span>

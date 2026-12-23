@@ -39,7 +39,7 @@ const L = {
       <h2 class="text-[clamp(2rem,4.6vw,3.5rem)] font-light leading-[1.06] tracking-[-0.025em]">
         {c.membership.title}
       </h2>
-      <p class="lockup__alt mt-2">{c.membership.alt}</p>
+      {c.membership.alt && <p class="lockup__alt mt-2">{c.membership.alt}</p>}
       <span class="lockup__rule"></span>
 
       <p class="mt-8 max-w-[46ch] text-[1.0625rem] font-light leading-[1.8] text-ink/75">

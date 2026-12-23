@@ -28,7 +28,7 @@ const units = UNITS.map((u) => ({
       <h2 class="text-[clamp(2rem,4.6vw,3.5rem)] font-light leading-[1.06] tracking-[-0.025em]">
         {c.units.title}
       </h2>
-      <p class="lockup__alt mt-2">{c.units.alt}</p>
+      {c.units.alt && <p class="lockup__alt mt-2">{c.units.alt}</p>}
       <span class="lockup__rule"></span>
       <p class="js-reveal mt-8 text-[1.0625rem] font-light leading-[1.8] text-ink/75">{c.units.lede}</p>
     </div>

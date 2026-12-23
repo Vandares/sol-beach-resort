@@ -82,7 +82,7 @@ const bubbles = Array.from({ length: 26 }, () => {
         <h2 class="text-[clamp(2.2rem,6vw,4.5rem)] font-light leading-[1.05] tracking-[-0.03em] text-paper">
           {c.azul.title}
         </h2>
-        <p class="lockup__alt mt-3 text-paper">{c.azul.alt}</p>
+        {c.azul.alt && <p class="lockup__alt mt-3 text-paper">{c.azul.alt}</p>}
 
         <div class="mt-10 grid gap-12 lg:grid-cols-12">
           <div class="lg:col-span-6">
@@ -131,9 +131,11 @@ const bubbles = Array.from({ length: 26 }, () => {
       data-descent-meter
       aria-hidden="true"
     >
-      <p class="text-[0.7rem] tracking-[0.18em] text-paper/60">DEPTH</p>
+      <p class="text-[0.7rem] tracking-[0.18em] text-paper/60">
+        {locale === "ar" ? "العمق" : "DEPTH"}
+      </p>
       <p class="mt-1 text-[1.6rem] font-light tabular-nums text-paper/70">
-        <span data-descent-depth>0</span>M
+        <span data-descent-depth>0</span>{locale === "ar" ? "م" : "M"}
       </p>
     </div>
   </div>

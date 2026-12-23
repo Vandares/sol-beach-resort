@@ -430,7 +430,7 @@ const ar: Dict = {
   },
   about: {
     title: "من نحن",
-    alt: "Who We Are",
+    alt: "",
     body: "سول بيتش ريزورت مجتمع خاص لكل من يبحث عن:",
     bodyPoints: [
       "الراحة والخصوصية.",
@@ -448,11 +448,11 @@ const ar: Dict = {
   },
   manifesto: {
     line: "سول ليست مكانًا تزوره، بل حياة تختار أن تعيشها",
-    attribution: "SOL is not a place you visit, it is a life you choose to live",
+    attribution: "",
   },
   beliefs: {
     title: "أسلوب الحياة في سول",
-    alt: "Life at SOL",
+    alt: "",
     lede: "للحياة في سول إيقاع مختلف: أيام هادئة، ومساحات مفتوحة، وأجواء تجمع بين الخصوصية واللقاء بالأصدقاء. هنا تأخذ وقتك بعيدًا عن زحمة المدينة.",
     items: [
       "الخصوصية",
@@ -463,7 +463,7 @@ const ar: Dict = {
   },
   facilities: {
     title: "التجارب في سول",
-    alt: "Experiences at SOL",
+    alt: "",
     lede: "خمسة وثلاثون ألف متر مربع من الساحل، وكل ما فيها مصمم لتُعاش لا لتُشاهد.",
     hint: "اسحب أو مرر",
     items: {
@@ -482,8 +482,8 @@ const ar: Dict = {
   },
   rides: {
     title: "رفاهية في كل توصيلة",
-    alt: "Luxury In Every Ride",
-    body: "خمسة وثلاثون ألف متر مربع مشي طويل تحت الشمس. كباتننا يوصلونك من البوابة إلى الشاطئ، فتصل بنفس النشاط الذي انطلقت به.",
+    alt: "",
+    body: "خمسة وثلاثون ألف متر مربع مسافة طويلة للمشي تحت الشمس، لذا بالإمكان صعود مركباتنا المميزة لإيصالك من البوابة إلى الشاطئ.",
     points: [
       "من البوابة إلى الشاطئ",
       "الكباتن جاهزون طوال اليوم",
@@ -494,7 +494,7 @@ const ar: Dict = {
   azul: {
     surface: "فوق السطح، سول.",
     title: "وتحته، أزول.",
-    alt: "Azul Diving Club",
+    alt: "",
     body: "أزول دايفينغ كلوب نادي غوص لكل من يحب البحر، للمبتدئين والمحترفين. مسابح تدريب خاصة، ومدخل شاطئي مباشر، وكابتن معتمدون، كلها داخل البوابة نفسها.",
     reef: "تماثيل وُضعت في الأعماق ليتمكن المرجان من النمو عليها. مع الوقت تتحوّل إلى شعاب حيّة يمكنك السباحة بينها.",
     stat: "مركز غوص خمس نجوم معتمد من PADI",
@@ -502,7 +502,7 @@ const ar: Dict = {
   },
   night: {
     title: "نايت شيفت",
-    alt: "Night Shift",
+    alt: "",
     body: "نايت شيفت وجهتك الليلية المفضلة في سول. مكان للترفيه والسهر مع الأصدقاء، فيه جلسات وألعاب وبولينغ وأغاني، يناسب كل الأذواق. تقدر تحجزه لمناسباتك الخاصة مثل أعياد الميلاد وحفلات التخرج والاجتماعات الخاصة.",
     areas: [
       { name: "منطقة الجلوس", body: "جلسات مريحة للاسترخاء والاستمتاع بأجواء المساء." },
@@ -515,29 +515,29 @@ const ar: Dict = {
   },
   reviews: {
     title: "ماذا يقول العملاء",
-    alt: "Member reviews",
+    alt: "",
     stat: "تقييم من",
     items: [
       {
         quote:
-          "Ladies Day at Sol Beach was an amazing experience. The staff were incredibly welcoming, and the beach was pristine and beautiful.",
+          "يوم السيدات في سول بيتش كان تجربة رائعة. الموظفون في غاية الترحيب، والشاطئ نظيف وجميل.",
         name: "جود أ.",
       },
       {
         quote:
-          "In my opinion the best, cleanest beach resort in Jeddah. This is where I like to spend my weekends.",
+          "برأيي أفضل وأنظف منتجع شاطئي في جدة. هنا أحب أن أقضي إجازة نهاية الأسبوع.",
         name: "رانية م.",
       },
       {
         quote:
-          "I would highly recommend this beach to anyone who is looking for a good beach and family vibes.",
+          "أنصح بهذا الشاطئ بشدة لكل من يبحث عن شاطئ جميل وأجواء عائلية.",
         name: "سارة الشمري",
       },
     ],
   },
   units: {
     title: "الوحدات",
-    alt: "The Units",
+    alt: "",
     lede: "وحدات مريحة وعملية صُمّمت لتمنحك الخصوصية التي تحتاجها، بتشطيبات عالية الجودة.",
     areaLabel: "م²",
     note: "الوحدات غير مفروشة، والأثاث الظاهر في الصور لأغراض التوضيح فقط.",
@@ -566,7 +566,7 @@ const ar: Dict = {
   },
   membership: {
     title: "العضوية",
-    alt: "Membership",
+    alt: "",
     body: "تعتمد سول نظام العضوية السنوية، وهذا ما يحافظ على خصوصية المكان وجودة الخدمة لأعضائه.",
     tiersLabel: "اختر نوع العضوية",
     capacityLabel: "الطاقة الاستيعابية",
@@ -641,7 +641,7 @@ const ar: Dict = {
   },
   visit: {
     title: "الموقع",
-    alt: "Find us",
+    alt: "",
     addressLabel: "العنوان",
     address:
       "منتجع سول، ٦٩٩٨ شارع الأمير عبدالله الفيصل، حي أبحر الشمالية، جدة ٢٣٨١٢، المملكة العربية السعودية",
@@ -654,7 +654,7 @@ const ar: Dict = {
     tagline: "دع سولك يشرق بلمعان الشمس",
     follow: "تابعنا",
     rights: "جميع الحقوق محفوظة.",
-    powered: "Powered by SOL Beach Resort 2026",
+    powered: "سول بيتش ريزورت ٢٠٢٦",
   },
 };
 

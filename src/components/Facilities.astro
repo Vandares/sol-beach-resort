@@ -27,7 +27,7 @@ const cards = FACILITY_ORDER.map((id, i) => ({
         <h2 class="text-[clamp(2rem,4.4vw,3.25rem)] font-light leading-[1.08] tracking-[-0.02em]">
           {c.facilities.title}
         </h2>
-        <p class="lockup__alt mt-2">{c.facilities.alt}</p>
+        {c.facilities.alt && <p class="lockup__alt mt-2">{c.facilities.alt}</p>}
         <span class="lockup__rule"></span>
         <p class="mt-8 text-[1.0625rem] font-light leading-[1.75] text-ink/75">{c.facilities.lede}</p>
       </div>

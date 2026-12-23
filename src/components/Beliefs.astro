@@ -25,7 +25,7 @@ const cells = [
       <h2 class="text-[clamp(2rem,4.4vw,3.25rem)] font-light leading-[1.08] tracking-[-0.02em]">
         {c.beliefs.title}
       </h2>
-      <p class="lockup__alt mt-2">{c.beliefs.alt}</p>
+      {c.beliefs.alt && <p class="lockup__alt mt-2">{c.beliefs.alt}</p>}
       <span class="lockup__rule"></span>
       <p class="js-reveal mt-8 text-[1.0625rem] font-light leading-[1.75] text-ink/75">
         {c.beliefs.lede}

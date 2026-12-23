@@ -24,9 +24,11 @@ const words = c.manifesto.line.split(" ");
       ))}
     </blockquote>
 
-    <p class="lockup__alt mt-9 max-w-[46ch]" dir={locale === "en" ? "rtl" : "ltr"}>
-      {c.manifesto.attribution}
-    </p>
+    {c.manifesto.attribution && (
+      <p class="lockup__alt mt-9 max-w-[46ch]" dir={locale === "en" ? "rtl" : "ltr"}>
+        {c.manifesto.attribution}
+      </p>
+    )}
   </div>
 </section>
 

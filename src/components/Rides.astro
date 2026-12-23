@@ -29,7 +29,7 @@ const c = t(locale);
       <h2 class="text-[clamp(2rem,4.4vw,3.25rem)] font-light leading-[1.08] tracking-[-0.02em]">
         {c.rides.title}
       </h2>
-      <p class="lockup__alt mt-2">{c.rides.alt}</p>
+      {c.rides.alt && <p class="lockup__alt mt-2">{c.rides.alt}</p>}
       <span class="lockup__rule"></span>
 
       <p class="js-reveal mt-8 max-w-[52ch] text-[1.0625rem] font-light leading-[1.8] text-ink/75">
