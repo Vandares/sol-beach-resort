@@ -26,6 +26,23 @@ const c = t(locale);
           {c.about.body}
         </p>
 
+        {c.about.bodyPoints && (
+          <ul class="js-reveal mt-6 max-w-[58ch] space-y-3 text-[1.0625rem] font-light leading-[1.75] text-ink/80">
+            {c.about.bodyPoints.map((point) => (
+              <li class="flex gap-3">
+                <span class="mt-[0.85em] h-px w-5 shrink-0 bg-espresso/35" aria-hidden="true"></span>
+                <span>{point}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {c.about.bodyTail && (
+          <p class="js-reveal mt-6 max-w-[58ch] text-[1.15rem] font-light leading-[1.75] text-ink/85">
+            {c.about.bodyTail}
+          </p>
+        )}
+
         <dl class="mt-14 grid gap-10 sm:grid-cols-2">
           <div class="js-reveal border-t border-espresso/15 pt-6">
             <dt class="text-[0.95rem] font-medium">{c.about.vision.title}</dt>
